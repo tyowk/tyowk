@@ -10,7 +10,7 @@
     <a href="https://github.com/tyowk">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
     </a>
-    <a href="https://discord.com/users/1009314804525178920">
+    <a href="">
       <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
     </a>
     <a href="https://discord.com/invite/idn">
@@ -19,7 +19,9 @@
   </p>
   <br/>
   <div>
+    <a href="https://discord.com/users/1009314804525178920">
     <img src="https://lanyard.cnrad.dev/api/1009314804525178920?showDisplayName=true&animated=true&hideProfile=false&theme=dark&ignoreAppId=&idleMessage=beep%20boop%20are%20you%20a%20robot%3F&uwu=true" alt="Lanyard Status">
+    </a>
   </div>
   <br/>
   <hr width="50%">
